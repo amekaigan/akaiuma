@@ -453,6 +453,12 @@ scripts/               YouTube台本（まだ無い）
 記事ファイルは `blog/<slug>/index.html` とする。slug は英小文字とハイフン。
 日付はファイル名ではなく、メタ情報の `published` で持つ。
 
+### 検索エンジンへの更新の知らせ（IndexNow、2026年12月2日〜）
+
+本番に保存すると `.github/workflows/indexnow.yml` が約2分半待ってから（サイト生成の自動保存と公開を待つため）、
+変わったページ（`sitemap.xml` に載っているものだけ）を IndexNow（Bing など）に知らせる。仕組みは `.github/scripts/indexnow.py`。
+直下の `907b06dfc76d9242f339a017ba3bda23.txt` は IndexNow の鍵。公開が必要なファイルなので**消さない・名前を変えない**。
+
 ### 生成スクリプトの実行
 
 記事を追加・修正したあとは、必ず以下を実行する。

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="発注は1枚の表で決まる">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="発注の材料は1枚に束ねる">
   <defs>
     <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="3" fill="#FFFFFF" fill-opacity=".16"/></pattern>
   </defs>
@@ -21,8 +21,8 @@
   </g>
   <g font-family="'Hiragino Sans','Yu Gothic UI','Noto Sans JP','Meiryo',sans-serif">
     <text x="80" y="112" font-size="34" font-weight="700" fill="#FFFFFF" fill-opacity=".85" letter-spacing="4">仕入れ</text>
-    <text x="80" y="277" font-size="80" font-weight="700" fill="#FFFFFF">発注は1枚の</text>
-    <text x="80" y="383" font-size="80" font-weight="700" fill="#FFFFFF">表で決まる</text>
+    <text x="80" y="277" font-size="80" font-weight="700" fill="#FFFFFF">発注の材料は</text>
+    <text x="80" y="383" font-size="80" font-weight="700" fill="#FFFFFF">1枚に束ねる</text>
     <g transform="translate(80 490) scale(0.5)"><path fill="#FFFFFF" d="M4 64 L9 54 L26 38 L44 21 L45 9 L51 0 L59 15 L62 13 L72 1 L79 19 L85 34 L88 60 L84 96 L48 96 L40 86 L26 78 L12 70 Z"/><circle cx="34" cy="44" r="3.8" fill="#9A4A18"/></g>
     <text x="138" y="534" font-size="30" font-weight="700" fill="#FFFFFF" letter-spacing="3">あかいうま</text>
   </g>

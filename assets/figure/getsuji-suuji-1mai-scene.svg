@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="830" viewBox="0 0 720 830" role="img" aria-label="月末の机で、モールごとの売上画面と手数料の請求書、棚の在庫のメモがばらばらに並び、困っている人">
+<rect width="720" height="830" fill="#FFFFFF"/>
+<rect x="34" y="50" width="352" height="22" rx="11" fill="#EDB7BF"/>
+<text x="40" y="70" font-size="34" font-weight="700" fill="#1F2328" text-anchor="start">月末、数字がばらばら</text>
+<rect x="46" y="125" width="190" height="150" rx="14" fill="#EDB7BF"/>
+<rect x="40" y="130" width="190" height="150" rx="14" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="135" y="180" font-size="26" font-weight="700" fill="#1F2328" text-anchor="middle">楽天の</text>
+<text x="135" y="214" font-size="26" font-weight="700" fill="#1F2328" text-anchor="middle">売上画面</text>
+<path d="M70 240 H200 M70 260 H170" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="271" y="105" width="190" height="150" rx="14" fill="#DCDFE3"/>
+<rect x="265" y="110" width="190" height="150" rx="14" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="360" y="160" font-size="26" font-weight="700" fill="#1F2328" text-anchor="middle">Amazonの</text>
+<text x="360" y="194" font-size="26" font-weight="700" fill="#1F2328" text-anchor="middle">売上画面</text>
+<path d="M295 222 H425 M295 242 H390" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="496" y="135" width="190" height="150" rx="14" fill="#EDB7BF"/>
+<rect x="490" y="140" width="190" height="150" rx="14" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="585" y="190" font-size="26" font-weight="700" fill="#1F2328" text-anchor="middle">手数料の</text>
+<text x="585" y="224" font-size="26" font-weight="700" fill="#1F2328" text-anchor="middle">請求書</text>
+<path d="M520 252 H650 M520 272 H610" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="66" y="325" width="220" height="130" rx="14" fill="#DCDFE3"/>
+<rect x="60" y="330" width="220" height="130" rx="14" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="170" y="380" font-size="26" font-weight="700" fill="#1F2328" text-anchor="middle">棚の在庫</text>
+<text x="170" y="414" font-size="26" font-weight="700" fill="#1F2328" text-anchor="middle">のメモ</text>
+<circle cx="496" cy="402" r="46" fill="#DCDFE3"/>
+<circle cx="490" cy="408" r="46" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="474" cy="404" r="3.5" fill="#1F2328"/>
+<circle cx="506" cy="404" r="3.5" fill="#1F2328"/>
+<path d="M478 430 Q490 422 502 430" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M470 360 L462 344 M492 356 L494 338 M514 362 L526 348" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M430 560 Q434 470 490 466 Q546 470 550 560" fill="#EDB7BF" transform="translate(6 -5)"/>
+<path d="M430 560 Q434 470 490 466 Q546 470 550 560" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="600" y="330" font-size="48" font-weight="700" fill="#A4243B" text-anchor="middle">？</text>
+<text x="40" y="620" font-size="28" font-weight="400" fill="#3D444D" text-anchor="start">どれとどれを並べれば、</text>
+<text x="40" y="662" font-size="28" font-weight="400" fill="#3D444D" text-anchor="start">利益が残ったか分かるのか。</text>
+<path d="M40 700 H680" fill="none" stroke="#DCDFE3" stroke-width="3.5" stroke-linecap="round"/>
+<text x="40" y="750" font-size="28" font-weight="700" fill="#1F2328" text-anchor="start">1か月を1行にして、利益の横に</text>
+<text x="40" y="792" font-size="28" font-weight="700" fill="#A4243B" text-anchor="start">在庫金額を置くと見比べられる</text>
+</svg>

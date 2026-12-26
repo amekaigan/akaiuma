@@ -296,8 +296,10 @@ function buildAutoThumb(article, slug) {
   const copy = (article.thumbcopy || '').trim() || shortTitle(article.title);
   // 文字は左の半分に収める。右の半分は絵に使う
   // 1行が長いときは、絵の円にかからないよう字を小さくする
-  const lines = wrapForThumb(copy, 8, 3);
-  const longest = Math.max(...lines.map((ln) => ln.length));
+  // thumbcopy に「/」があれば、そこで改行する（2026-12-27）。なければ自動で折り返す
+  const lines = copy.includes('/') ? copy.split('/').map((t) => t.trim()).filter(Boolean).slice(0, 3) : wrapForThumb(copy, 8, 3);
+  // 半角の英数字は、全角の0.6文字分として数える
+  const longest = Math.max(...lines.map((ln) => [...ln].reduce((w, ch) => w + (/[ -~]/.test(ch) ? 0.6 : 1), 0)));
   const size = Math.min(lines.length >= 3 ? 70 : lines.length === 2 ? 80 : 88, Math.floor(580 / longest));
   const top = 330 - ((lines.length - 1) * (size * 1.32)) / 2;
   const text = lines
@@ -310,7 +312,7 @@ function buildAutoThumb(article, slug) {
   // 地は濃い色で全面を塗る。白地に文字だけだと、一覧で文章の一部に見えてしまうため。
   // グラデーションや影は使わず、同じ色の濃淡の面だけで組む（フラットデザイン）
   const horse = 'M4 64 L9 54 L26 38 L44 21 L45 9 L51 0 L59 15 L62 13 L72 1 L79 19 L85 34 L88 60 L84 96 L48 96 L40 86 L26 78 L12 70 Z';
-  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="${escapeHtml(copy)}">
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="${escapeHtml(copy.replace(/\//g, ' '))}">
   <defs>
     <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="3" fill="#FFFFFF" fill-opacity=".16"/></pattern>
   </defs>

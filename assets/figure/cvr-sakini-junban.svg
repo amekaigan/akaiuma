@@ -1,18 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="820" viewBox="0 0 720 820" role="img" aria-label="CVR、集客、単価の順に手をつけ、数字が動かなくなったら次へ移る流れ">
-<rect width="720" height="820" fill="#FFFFFF"/>
-<rect x="34" y="50" width="250" height="22" rx="11" fill="#EDB7BF"/><text x="40" y="70" font-size="34" font-weight="700" fill="#1F2328" text-anchor="start">手をつける順番</text>
-<rect x="46" y="120" width="640" height="170" rx="14" fill="#EDB7BF"/><rect x="40" y="125" width="640" height="170" rx="14" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="70" y="179" font-size="36" font-weight="700" fill="#A4243B" text-anchor="start">1. CVR</text>
-<text x="70" y="225" font-size="28" font-weight="700" fill="#1F2328" text-anchor="start">来た人が買う割合を上げる</text>
-<text x="70" y="267" font-size="26" font-weight="400" fill="#3D444D" text-anchor="start">次へ移る合図：直しても動かなくなる</text>
-<path d="M360 307 V351 M348 337 L360 351 L372 337" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="46" y="360" width="640" height="170" rx="14" fill="#DCDFE3"/><rect x="40" y="365" width="640" height="170" rx="14" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="70" y="419" font-size="36" font-weight="700" fill="#A4243B" text-anchor="start">2. 集客</text>
-<text x="70" y="465" font-size="28" font-weight="700" fill="#1F2328" text-anchor="start">広告・検索で来る人を増やす</text>
-<text x="70" y="507" font-size="26" font-weight="400" fill="#3D444D" text-anchor="start">次へ移る合図：広告の効率が伸びない</text>
-<path d="M360 547 V591 M348 577 L360 591 L372 577" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="46" y="600" width="640" height="170" rx="14" fill="#DCDFE3"/><rect x="40" y="605" width="640" height="170" rx="14" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="70" y="659" font-size="36" font-weight="700" fill="#A4243B" text-anchor="start">3. 単価</text>
-<text x="70" y="705" font-size="28" font-weight="700" fill="#1F2328" text-anchor="start">同じセッションで売上を増やす</text>
-<text x="70" y="747" font-size="26" font-weight="400" fill="#3D444D" text-anchor="start">CVRが落ちていないかも一緒に見る</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="890" viewBox="0 0 720 890" role="img" aria-label="やりたいことを手間と費用で分け、軽いものの中ではCVR、集客、単価の順に選び、重いものは後に回す流れ">
+<rect width="720" height="890" fill="#FFFFFF"/>
+<rect x="34" y="50" width="522" height="22" rx="11" fill="#EDB7BF"/><text x="40" y="70" font-size="34" font-weight="700" fill="#1F2328" text-anchor="start">重さで分けてから、順番をつける</text>
+<rect x="146" y="110" width="440" height="80" rx="14" fill="#DCDFE3"/><rect x="140" y="115" width="440" height="80" rx="14" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="360" y="166" font-size="28" font-weight="700" fill="#1F2328" text-anchor="middle">やりたいことを書き出す</text>
+<path d="M360 208 V252 M348 238 L360 252 L372 238" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="46" y="275" width="640" height="330" rx="14" fill="#EDB7BF"/><rect x="40" y="280" width="640" height="330" rx="14" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="70" y="332" font-size="32" font-weight="700" fill="#1F2328" text-anchor="start">手間と費用が軽いもの</text>
+<text x="70" y="374" font-size="26" font-weight="400" fill="#3D444D" text-anchor="start">同じ重さなら、この順に選ぶ</text>
+<text x="70" y="430" font-size="32" font-weight="700" fill="#A4243B" text-anchor="start">1. CVR</text>
+<text x="210" y="430" font-size="26" font-weight="400" fill="#1F2328" text-anchor="start">来た人が買う割合を上げる</text>
+<text x="70" y="492" font-size="32" font-weight="700" fill="#A4243B" text-anchor="start">2. 集客</text>
+<text x="210" y="492" font-size="26" font-weight="400" fill="#1F2328" text-anchor="start">来る人を増やす</text>
+<text x="70" y="554" font-size="32" font-weight="700" fill="#A4243B" text-anchor="start">3. 単価</text>
+<text x="210" y="554" font-size="26" font-weight="400" fill="#1F2328" text-anchor="start">1件あたりの金額を上げる</text>
+<path d="M360 625 V669 M348 655 L360 669 L372 655" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="46" y="690" width="640" height="140" rx="14" fill="#DCDFE3"/><rect x="40" y="695" width="640" height="140" rx="14" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="70" y="747" font-size="32" font-weight="700" fill="#1F2328" text-anchor="start">手間と費用が重いもの</text>
+<text x="70" y="793" font-size="26" font-weight="400" fill="#3D444D" text-anchor="start">後に回す。CVRの改善でも同じ</text>
 </svg>

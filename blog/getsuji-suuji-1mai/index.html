@@ -10,7 +10,7 @@ level: intermediate
 tags: 複数チャネル運用
 disclosure:
 thumb:
-thumbcopy: 売上の横に在庫金額を置く
+thumbcopy: 月次の表は/売上の横に在庫金額
 takeaways: 売上から利益と在庫金額までを1か月1行に並べる表の列と出どころ | 月末の在庫数を金額に直して、毎月同じ条件で残す手順 | 前月との差から、掘り下げる先（値付け・固定費・在庫）を絞る順番
 search_intent: 毎月、売上・粗利・在庫金額をどう並べて記録し、前の月と何を比べれば、売れているのに利益が残らない状態に気づけるのか。
 title_reason: 読者が知りたいのは指標の定義ではなく、毎月何を並べて見るかである。前半に「ネットショップの月次管理」を置き、後半で答えそのもの（売上・粗利・在庫金額を1枚で見る）を示した。
@@ -240,7 +240,7 @@ title_reason: 読者が知りたいのは指標の定義ではなく、毎月何
 <div class="article-header" data-level="intermediate">
   <div class="article-category">数字管理<span style="display:inline-block; font-size:0.72em; font-weight:bold; color:#82182E; background:#FBF4F5; border-radius:4px; padding:2px 8px; margin-left:8px;">中級者向け</span></div>
   <h1>ネットショップの月次管理：売上・粗利・在庫金額を1枚で見る</h1>
-  <div class="article-meta"><span>公開：2026年12月27日</span><span>読了：約10分</span></div>
+  <div class="article-meta"><span>公開：2026年12月27日</span><span>読了：約11分</span></div>
 </div>
 
 <img class="article-thumb" src="/assets/thumb/auto/getsuji-suuji-1mai.svg" alt="" width="1200" height="630">
@@ -360,7 +360,25 @@ title_reason: 読者が知りたいのは指標の定義ではなく、毎月何
 
 <p>同じ費用が2つの列に入っていないかも確認してください。たとえば梱包担当の人件費を固定費に入れたなら、送料・梱包費の列には資材と配送の費用だけを入れます。</p>
 
-<!-- TODO:実体験 何を書くべきか：月次で必ず見ている数字はどれで、どんな順に並べていますか。それぞれ、どの画面や帳票から取っていますか。締めの基準（注文日・発送日など）と、いつ作業しているか、月末の在庫金額をどの単価で出しているかも教えてください -->
+<h3>利益の表の手前で、売れ方と広告の数字を見る</h3>
+
+<p>月次の表に入る売上は、月の途中の動きを足し合わせた結果です。売上が落ちた理由は、この表だけでは分かりません。筆者は、モールと自社サイトで次の数字を必ず見ています。</p>
+
+<ul>
+<li><strong>売れ方（モール・自社サイト共通）</strong>：売上、件数、セッション、転換率（CVR）、単価、売れている商品</li>
+<li><strong>広告</strong>：広告経由の売上、クリック単価（CPC）、広告費に対する売上の割合（ROAS）、使った金額</li>
+<li><strong>自社サイトで足すもの</strong>：参照元ごとのセッション、広告全体のセッション、広告以外の検索（オーガニック）のセッションと、それぞれの売上・CVR</li>
+</ul>
+
+<div class="ak-note">
+  <span class="ak-note-label">筆者の経験から</span>
+  <p>楽天市場などのモールで見るのは、上の2つくらいです。自社サイトは、GA4（Googleのアクセス解析）を中心に、どこから来た人がどれだけ買ったかまで見ています。</p>
+  <p>昨年との比較も行い、売上は日別の目標と常に比べています。今後は、これを商品ごとに見られる環境をつくりたいと考えています。</p>
+</div>
+
+<p>売上は、セッション×CVR×単価に分けられます。売上が減った月に3つを並べると、来た人が減ったのか、買う人の割合が下がったのか、1件あたりの金額が下がったのかを切り分けられます。</p>
+
+<!-- TODO:実体験 何を書くべきか：月次の売上は注文日・発送日のどちらで締めていますか。月末の在庫金額はどの単価（最後に仕入れた値段・平均など）で出していますか -->
 
 <!-- AUTO:AD:START -->
 
@@ -439,6 +457,11 @@ title_reason: 読者が知りたいのは指標の定義ではなく、毎月何
   <div class="ak-good"><span class="ak-compare-label">比べられる残し方</span><p>変える前の数字を記録し、できるだけ1つだけ変え、何を変えたかをメモに書きます。変える前と同じ長さの期間で比べます。</p></div>
 </div>
 
+<div class="ak-note">
+  <span class="ak-note-label">筆者の経験から</span>
+  <p>サイトの修正や改善をしたときは、必ず日付を残しています。修正の前と後で数字がどう変わったかを、あとから見られるようにするためです。</p>
+</div>
+
 <p>この記事では、利益の割合が何％なら良いか、在庫は何か月分までかといった基準の数字を決めていません。数字の意味はショップ、モール、商品、時期によって変わり、その都度判断するものだからです。表の役割は判断を自動で出すことではなく、判断の材料を同じ形でそろえることです。</p>
 
 <!-- TODO:実体験 何を書くべきか：以前は見ていたのに、見るのをやめた数字はありますか。それは何で、やめた理由は何ですか -->
@@ -503,11 +526,11 @@ title_reason: 読者が知りたいのは指標の定義ではなく、毎月何
     <span style="display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; font-size:0.86em; color:#1F2328; font-weight:bold; line-height:1.55;">限界利益の計算方法と上限広告費の出し方</span>
   </div>
 </a>
-<a href="/blog/juchu-kanri-iriguchi/" style="display:block; text-decoration:none; background:#fff; border:1px solid #E4E7EB; border-radius:8px; overflow:hidden;">
-  <div style="aspect-ratio:1200/630; background:#F4F5F6 url('/assets/thumb/auto/juchu-kanri-iriguchi.svg') center/cover no-repeat; border-radius:6px;"></div>
+<a href="/blog/fba-hyouka/" style="display:block; text-decoration:none; background:#fff; border:1px solid #E4E7EB; border-radius:8px; overflow:hidden;">
+  <div style="aspect-ratio:1200/630; background:#F4F5F6 url('/assets/thumb/auto/fba-hyouka.svg') center/cover no-repeat; border-radius:6px;"></div>
   <div style="padding:11px 13px;">
-    <span style="display:block; font-size:0.72em; color:#A4243B; font-weight:bold; margin-bottom:4px;">業務効率化</span>
-    <span style="display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; font-size:0.86em; color:#1F2328; font-weight:bold; line-height:1.55;">受注管理システムを選ぶ前に決める5つのこと</span>
+    <span style="display:block; font-size:0.72em; color:#A4243B; font-weight:bold; margin-bottom:4px;">販路・集客</span>
+    <span style="display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; font-size:0.86em; color:#1F2328; font-weight:bold; line-height:1.55;">Amazon FBAとは？使っている店長の正直な評価</span>
   </div>
 </a>
 </div>
@@ -517,7 +540,7 @@ title_reason: 読者が知りたいのは指標の定義ではなく、毎月何
 <div>
 <a href="/blog/#research" style="display:inline-block; background:#F4F5F6; font-size:0.85em; padding:7px 15px; border-radius:999px; margin:0 8px 8px 0; color:#1F2328; text-decoration:none;">リサーチ <span style="color:#656C76;">0</span></a>
 <a href="/blog/#sourcing" style="display:inline-block; background:#F4F5F6; font-size:0.85em; padding:7px 15px; border-radius:999px; margin:0 8px 8px 0; color:#1F2328; text-decoration:none;">仕入れ <span style="color:#656C76;">3</span></a>
-<a href="/blog/#sales" style="display:inline-block; background:#F4F5F6; font-size:0.85em; padding:7px 15px; border-radius:999px; margin:0 8px 8px 0; color:#1F2328; text-decoration:none;">販路・集客 <span style="color:#656C76;">5</span></a>
+<a href="/blog/#sales" style="display:inline-block; background:#F4F5F6; font-size:0.85em; padding:7px 15px; border-radius:999px; margin:0 8px 8px 0; color:#1F2328; text-decoration:none;">販路・集客 <span style="color:#656C76;">6</span></a>
 <a href="/blog/#inventory" style="display:inline-block; background:#F4F5F6; font-size:0.85em; padding:7px 15px; border-radius:999px; margin:0 8px 8px 0; color:#1F2328; text-decoration:none;">在庫管理 <span style="color:#656C76;">5</span></a>
 <a href="/blog/#numbers" style="display:inline-block; background:#F4F5F6; font-size:0.85em; padding:7px 15px; border-radius:999px; margin:0 8px 8px 0; color:#1F2328; text-decoration:none;">数字管理 <span style="color:#656C76;">4</span></a>
 <a href="/blog/#efficiency" style="display:inline-block; background:#F4F5F6; font-size:0.85em; padding:7px 15px; border-radius:999px; margin:0 8px 8px 0; color:#1F2328; text-decoration:none;">業務効率化 <span style="color:#656C76;">4</span></a>
@@ -527,7 +550,7 @@ title_reason: 読者が知りたいのは指標の定義ではなく、毎月何
 <h2 style="font-size:1.05em; color:#1F2328; font-weight:700; letter-spacing:.02em; margin:0 0 16px; padding:0 0 8px; border-bottom:2px solid #E4E7EB; position:relative;"><span style="border-bottom:2px solid #A4243B; padding-bottom:8px;">タグから探す</span></h2>
 <div>
 <a href="/tag/rakuten/" style="display:inline-block; background:#F4F5F6; font-size:0.85em; padding:7px 15px; border-radius:999px; margin:0 8px 8px 0; color:#1F2328; text-decoration:none;">楽天市場 <span style="color:#656C76;">3</span></a>
-<a href="/tag/amazon/" style="display:inline-block; background:#F4F5F6; font-size:0.85em; padding:7px 15px; border-radius:999px; margin:0 8px 8px 0; color:#1F2328; text-decoration:none;">Amazon <span style="color:#656C76;">9</span></a>
+<a href="/tag/amazon/" style="display:inline-block; background:#F4F5F6; font-size:0.85em; padding:7px 15px; border-radius:999px; margin:0 8px 8px 0; color:#1F2328; text-decoration:none;">Amazon <span style="color:#656C76;">10</span></a>
 <a href="/tag/yahoo/" style="display:inline-block; background:#F4F5F6; font-size:0.85em; padding:7px 15px; border-radius:999px; margin:0 8px 8px 0; color:#1F2328; text-decoration:none;">Yahoo!ショッピング <span style="color:#656C76;">3</span></a>
 <span style="display:inline-block; background:#F4F5F6; font-size:0.85em; padding:7px 15px; border-radius:999px; margin:0 8px 8px 0; color:#656C76;">自社サイト <span style="color:#656C76;">2</span></span>
 <a href="/tag/multi-channel/" style="display:inline-block; background:#F4F5F6; font-size:0.85em; padding:7px 15px; border-radius:999px; margin:0 8px 8px 0; color:#1F2328; text-decoration:none;">複数チャネル運用 <span style="color:#656C76;">7</span></a>
@@ -536,6 +559,13 @@ title_reason: 読者が知りたいのは指標の定義ではなく、毎月何
 <section style="margin:0 0 40px;">
 <h2 style="font-size:1.05em; color:#1F2328; font-weight:700; letter-spacing:.02em; margin:0 0 16px; padding:0 0 8px; border-bottom:2px solid #E4E7EB; position:relative;"><span style="border-bottom:2px solid #A4243B; padding-bottom:8px;">最新記事</span></h2>
 <div style="display:grid; grid-template-columns:repeat(auto-fill,minmax(148px,1fr)); gap:12px;">
+<a href="/blog/fba-hyouka/" style="display:block; text-decoration:none; background:#fff; border:1px solid #E4E7EB; border-radius:8px; overflow:hidden;">
+  <div style="aspect-ratio:1200/630; background:#F4F5F6 url('/assets/thumb/auto/fba-hyouka.svg') center/cover no-repeat; border-radius:6px;"></div>
+  <div style="padding:11px 13px;">
+    <span style="display:block; font-size:0.72em; color:#A4243B; font-weight:bold; margin-bottom:4px;">販路・集客</span>
+    <span style="display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; font-size:0.86em; color:#1F2328; font-weight:bold; line-height:1.55;">Amazon FBAとは？使っている店長の正直な評価</span>
+  </div>
+</a>
 <a href="/blog/juchu-kanri-iriguchi/" style="display:block; text-decoration:none; background:#fff; border:1px solid #E4E7EB; border-radius:8px; overflow:hidden;">
   <div style="aspect-ratio:1200/630; background:#F4F5F6 url('/assets/thumb/auto/juchu-kanri-iriguchi.svg') center/cover no-repeat; border-radius:6px;"></div>
   <div style="padding:11px 13px;">
@@ -555,13 +585,6 @@ title_reason: 読者が知りたいのは指標の定義ではなく、毎月何
   <div style="padding:11px 13px;">
     <span style="display:block; font-size:0.72em; color:#A4243B; font-weight:bold; margin-bottom:4px;">業務効率化</span>
     <span style="display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; font-size:0.86em; color:#1F2328; font-weight:bold; line-height:1.55;">少人数のEC担当者の1日</span>
-  </div>
-</a>
-<a href="/blog/setsumei-template-koushin/" style="display:block; text-decoration:none; background:#fff; border:1px solid #E4E7EB; border-radius:8px; overflow:hidden;">
-  <div style="aspect-ratio:1200/630; background:#F4F5F6 url('/assets/thumb/auto/setsumei-template-koushin.svg') center/cover no-repeat; border-radius:6px;"></div>
-  <div style="padding:11px 13px;">
-    <span style="display:block; font-size:0.72em; color:#A4243B; font-weight:bold; margin-bottom:4px;">販路・集客</span>
-    <span style="display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; font-size:0.86em; color:#1F2328; font-weight:bold; line-height:1.55;">商品説明文のテンプレートを更新する手順と見る数字</span>
   </div>
 </a>
 </div>

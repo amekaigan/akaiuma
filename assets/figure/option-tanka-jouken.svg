@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="860" viewBox="0 0 720 860" role="img" aria-label="オプションにする商品の3つの条件。一緒に使う、本体よりずっと安い、迷わず選べる。例はスマホとスマホケース、サッカーボールとボール入れ">
+<rect width="720" height="860" fill="#FFFFFF"/>
+<rect x="34" y="50" width="454" height="22" rx="11" fill="#EDB7BF"/><text x="40" y="70" font-size="34" font-weight="700" fill="#1F2328" text-anchor="start">オプションにする商品の条件</text>
+<rect x="46" y="120" width="640" height="170" rx="14" fill="#EDB7BF"/><rect x="40" y="125" width="640" height="170" rx="14" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="70" y="179" font-size="34" font-weight="700" fill="#A4243B" text-anchor="start">1. 一緒に使う</text>
+<text x="70" y="227" font-size="28" font-weight="400" fill="#1F2328" text-anchor="start">本体を買った人の多くが</text>
+<text x="70" y="267" font-size="28" font-weight="400" fill="#1F2328" text-anchor="start">すぐに必要とするもの</text>
+<rect x="46" y="335" width="640" height="170" rx="14" fill="#DCDFE3"/><rect x="40" y="340" width="640" height="170" rx="14" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="70" y="394" font-size="34" font-weight="700" fill="#A4243B" text-anchor="start">2. 本体よりずっと安い</text>
+<text x="70" y="442" font-size="28" font-weight="400" fill="#1F2328" text-anchor="start">例：1万円の商品に</text>
+<text x="70" y="482" font-size="28" font-weight="400" fill="#1F2328" text-anchor="start">1,000円くらい</text>
+<rect x="46" y="550" width="640" height="170" rx="14" fill="#DCDFE3"/><rect x="40" y="555" width="640" height="170" rx="14" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="70" y="609" font-size="34" font-weight="700" fill="#A4243B" text-anchor="start">3. 迷わず選べる</text>
+<text x="70" y="657" font-size="28" font-weight="400" fill="#1F2328" text-anchor="start">サイズや色を、</text>
+<text x="70" y="697" font-size="28" font-weight="400" fill="#1F2328" text-anchor="start">あれこれ選ばなくてよいもの</text>
+<text x="40" y="785" font-size="28" font-weight="700" fill="#1F2328" text-anchor="start">スマホ ＋ スマホケース</text>
+<text x="40" y="827" font-size="28" font-weight="700" fill="#1F2328" text-anchor="start">サッカーボール ＋ ボール入れ</text>
+</svg>

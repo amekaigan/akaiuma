@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="910" viewBox="0 0 720 910" role="img" aria-label="注文100件で、オプションなし、5％の人が付けた場合、50％の人が付けた場合の売上と利益を比べた計算例。利益は15万円、15万2,500円、17万5千円">
+<rect width="720" height="910" fill="#FFFFFF"/>
+<rect x="34" y="50" width="386" height="22" rx="11" fill="#EDB7BF"/><text x="40" y="70" font-size="34" font-weight="700" fill="#1F2328" text-anchor="start">100件の注文で比べる</text>
+<text x="40" y="120" font-size="26" font-weight="400" fill="#3D444D" text-anchor="start">本体1万円・オプション1,000円の計算例</text>
+<rect x="46" y="155" width="640" height="200" rx="14" fill="#DCDFE3"/><rect x="40" y="160" width="640" height="200" rx="14" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="70" y="210" font-size="32" font-weight="700" fill="#1F2328" text-anchor="start">オプションなし</text>
+<text x="70" y="256" font-size="28" font-weight="400" fill="#1F2328" text-anchor="start">売上 100万円</text>
+<text x="70" y="298" font-size="28" font-weight="700" fill="#A4243B" text-anchor="start">利益 15万円</text>
+<rect x="70" y="318" width="360" height="20" rx="6" fill="#1F2328"/>
+<rect x="46" y="385" width="640" height="200" rx="14" fill="#DCDFE3"/><rect x="40" y="390" width="640" height="200" rx="14" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="70" y="440" font-size="32" font-weight="700" fill="#1F2328" text-anchor="start">5％の人が付けた</text>
+<text x="70" y="486" font-size="28" font-weight="400" fill="#1F2328" text-anchor="start">売上 100万5千円</text>
+<text x="70" y="528" font-size="28" font-weight="700" fill="#A4243B" text-anchor="start">利益 15万2,500円</text>
+<rect x="70" y="548" width="366" height="20" rx="6" fill="#1F2328"/>
+<rect x="46" y="615" width="640" height="200" rx="14" fill="#EDB7BF"/><rect x="40" y="620" width="640" height="200" rx="14" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="70" y="670" font-size="32" font-weight="700" fill="#1F2328" text-anchor="start">50％の人が付けた</text>
+<text x="70" y="716" font-size="28" font-weight="400" fill="#1F2328" text-anchor="start">売上 105万円</text>
+<text x="70" y="758" font-size="28" font-weight="700" fill="#A4243B" text-anchor="start">利益 17万5千円</text>
+<rect x="70" y="778" width="420" height="20" rx="6" fill="#1F2328"/>
+<text x="40" y="875" font-size="24" font-weight="400" fill="#656C76" text-anchor="start">※棒の長さは利益。広告費と来た人の数は同じ</text>
+</svg>

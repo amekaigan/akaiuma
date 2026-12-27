@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="700" viewBox="0 0 720 700" role="img" aria-label="スマホの商品ページで、カートに入れる前にスマホケースのオプションにチェックを入れているお客さん">
+<rect width="720" height="700" fill="#FFFFFF"/>
+<rect x="34" y="50" width="386" height="22" rx="11" fill="#EDB7BF"/><text x="40" y="70" font-size="34" font-weight="700" fill="#1F2328" text-anchor="start">「これも付けておこう」</text>
+<rect x="46" y="115" width="390" height="400" rx="14" fill="#DCDFE3"/><rect x="40" y="120" width="390" height="400" rx="14" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M75 165 H165 V315 H75 Z" fill="#EDB7BF" transform="translate(6 -5)"/><path d="M75 165 H165 V315 H75 Z" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M108 295 H132" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="195" y="205" font-size="30" font-weight="700" fill="#1F2328" text-anchor="start">スマホ</text>
+<text x="195" y="247" font-size="28" font-weight="400" fill="#1F2328" text-anchor="start">10,000円</text>
+<rect x="65" y="350" width="340" height="80" rx="12" fill="#FFFFFF" stroke="#1F2328" stroke-width="3.5"/>
+<rect x="82" y="374" width="32" height="32" rx="6" fill="none" stroke="#1F2328" stroke-width="3.5"/>
+<path d="M89 390 L97 398 L109 380" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="130" y="384" font-size="26" font-weight="700" fill="#1F2328" text-anchor="start">スマホケース</text>
+<text x="130" y="416" font-size="26" font-weight="400" fill="#A4243B" text-anchor="start">＋1,000円</text>
+<rect x="65" y="452" width="340" height="50" rx="25" fill="#1F2328"/>
+<text x="235" y="486" font-size="26" font-weight="700" fill="#FFFFFF" text-anchor="middle">カートに入れる</text>
+<circle cx="576" cy="295" r="40" fill="#DCDFE3"/><circle cx="570" cy="300" r="40" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="556" cy="297" r="3.5" fill="#1F2328"/><circle cx="584" cy="297" r="3.5" fill="#1F2328"/><path d="M559 318 Q570 328 581 318" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M516 428 Q520 352 570 348 Q620 352 624 428" fill="#EDB7BF" transform="translate(6 -5)"/><path d="M516 428 Q520 352 570 348 Q620 352 624 428" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M516 428 L470 405" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M40 565 H680" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="40" y="620" font-size="28" font-weight="400" fill="#3D444D" text-anchor="start">別の商品ページを開かせない。</text>
+<text x="40" y="662" font-size="28" font-weight="700" fill="#A4243B" text-anchor="start">買うと決めた商品の、すぐ下で選んでもらう。</text>
+</svg>

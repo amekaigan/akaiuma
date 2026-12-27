@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="960" viewBox="0 0 720 960" role="img" aria-label="自社倉庫・預け先・移動中の在庫の数を合わせ、商品ごとに原価を掛け、合計して月末在庫金額の列に入れる流れ">
+<rect width="720" height="960" fill="#FFFFFF"/>
+<rect x="34" y="50" width="420" height="22" rx="11" fill="#EDB7BF"/>
+<text x="40" y="70" font-size="34" font-weight="700" fill="#1F2328" text-anchor="start">在庫金額にするまでの3段</text>
+<rect x="46" y="115" width="640" height="170" rx="14" fill="#EDB7BF"/>
+<rect x="40" y="120" width="640" height="170" rx="14" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="70" y="176" font-size="30" font-weight="700" fill="#1F2328" text-anchor="start">① 数を合わせる</text>
+<text x="70" y="222" font-size="26" font-weight="400" fill="#3D444D" text-anchor="start">自社倉庫・預け先・移動中を</text>
+<text x="70" y="260" font-size="26" font-weight="400" fill="#3D444D" text-anchor="start">それぞれ1回だけ数える</text>
+<path d="M360 302 V358 M348 344 L360 358 L372 344" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="46" y="365" width="640" height="170" rx="14" fill="#DCDFE3"/>
+<rect x="40" y="370" width="640" height="170" rx="14" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="70" y="426" font-size="30" font-weight="700" fill="#1F2328" text-anchor="start">② 原価を掛ける</text>
+<text x="70" y="472" font-size="26" font-weight="400" fill="#3D444D" text-anchor="start">販売価格ではなく原価。</text>
+<text x="70" y="510" font-size="26" font-weight="400" fill="#3D444D" text-anchor="start">単価の決め方は毎月同じ</text>
+<path d="M360 552 V608 M348 594 L360 608 L372 594" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="46" y="615" width="640" height="170" rx="14" fill="#EDB7BF"/>
+<rect x="40" y="620" width="640" height="170" rx="14" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="70" y="676" font-size="30" font-weight="700" fill="#1F2328" text-anchor="start">③ 月末在庫金額の列へ</text>
+<text x="70" y="722" font-size="26" font-weight="400" fill="#3D444D" text-anchor="start">合計して表の1行に入れる。</text>
+<text x="70" y="760" font-size="26" font-weight="400" fill="#3D444D" text-anchor="start">決め方を変えた月はメモ</text>
+<text x="40" y="890" font-size="26" font-weight="400" fill="#3D444D" text-anchor="start">数が違っても、単価の置き方がぶれても</text>
+<text x="40" y="928" font-size="26" font-weight="700" fill="#A4243B" text-anchor="start">金額は動く。だから順番を分ける。</text>
+</svg>

@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1100" viewBox="0 0 720 1100" role="img" aria-label="在庫表の1行に置く列を、SKU・いつ・いくつ・いくら・動き・どこ・メモの順に縦に並べ、経過日数の長い順に並べ替える図">
-<rect width="720" height="1100" fill="#FFFFFF"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1220" viewBox="0 0 720 1220" role="img" aria-label="在庫表の1行に置く列を、SKU・いつ・いくつ・いくら・動き・どこ・メモの順に縦に並べ、経過日数の長い順に並べ替える図">
+<rect width="720" height="1220" fill="#FFFFFF"/>
 <rect x="34" y="50" width="360" height="22" rx="11" fill="#EDB7BF"/>
 <text x="40" y="70" font-size="34" font-weight="700" fill="#1F2328">在庫表の1行に置く列</text>
 <rect x="46" y="115" width="140" height="82" rx="14" fill="#DCDFE3"/>
@@ -21,7 +21,7 @@
 <rect x="46" y="523" width="140" height="82" rx="14" fill="#DCDFE3"/>
 <rect x="40" y="528" width="140" height="82" rx="14" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="110" y="580" font-size="28" font-weight="700" fill="#1F2328" text-anchor="middle">動き</text>
-<text x="205" y="580" font-size="26" font-weight="400" fill="#3D444D" text-anchor="start">直近30日の販売数</text>
+<text x="205" y="580" font-size="26" font-weight="400" fill="#3D444D" text-anchor="start">直近の販売数（期間は自店で）</text>
 <rect x="46" y="625" width="140" height="82" rx="14" fill="#EDB7BF"/>
 <rect x="40" y="630" width="140" height="82" rx="14" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="110" y="682" font-size="28" font-weight="700" fill="#1F2328" text-anchor="middle">どこ</text>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="900" viewBox="0 0 720 900" role="img" aria-label="仮の数字で、価格1,200円から手数料と送料400円を引くと戻る現金は800円、さらに原価1,000円を引くと限界利益はマイナス200円になる図">
+<rect width="720" height="900" fill="#FFFFFF"/>
+<rect x="34" y="50" width="420" height="22" rx="11" fill="#EDB7BF"/>
+<text x="40" y="70" font-size="34" font-weight="700" fill="#1F2328">値引きの前の2つの引き算</text>
+<text x="40" y="120" font-size="24" font-weight="400" fill="#3D444D" text-anchor="start">仮の数字</text>
+<rect x="46" y="185" width="456" height="70" rx="12" fill="#EDB7BF"/>
+<rect x="40" y="190" width="456" height="70" rx="12" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="40" y="176" font-size="26" font-weight="700" fill="#1F2328" text-anchor="start">値引き後の価格</text>
+<text x="512" y="236" font-size="28" font-weight="700" fill="#1F2328" text-anchor="start">1,200円</text>
+<rect x="46" y="315" width="152" height="70" rx="12" fill="#DCDFE3"/>
+<rect x="40" y="320" width="152" height="70" rx="12" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="40" y="306" font-size="26" font-weight="700" fill="#1F2328" text-anchor="start">－ 手数料・送料</text>
+<text x="208" y="366" font-size="28" font-weight="700" fill="#1F2328" text-anchor="start">400円</text>
+<rect x="46" y="445" width="304" height="70" rx="12" fill="#EDB7BF"/>
+<rect x="40" y="450" width="304" height="70" rx="12" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="40" y="436" font-size="26" font-weight="700" fill="#1F2328" text-anchor="start">＝ 戻る現金</text>
+<text x="360" y="496" font-size="28" font-weight="700" fill="#1F2328" text-anchor="start">800円</text>
+<rect x="46" y="575" width="380" height="70" rx="12" fill="#DCDFE3"/>
+<rect x="40" y="580" width="380" height="70" rx="12" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="40" y="566" font-size="26" font-weight="700" fill="#1F2328" text-anchor="start">－ 原価（もう払った分）</text>
+<text x="436" y="626" font-size="28" font-weight="700" fill="#1F2328" text-anchor="start">1,000円</text>
+<text x="40" y="700" font-size="26" font-weight="700" fill="#1F2328" text-anchor="start">＝ 限界利益</text>
+<text x="40" y="750" font-size="34" font-weight="700" fill="#A4243B" text-anchor="start">－200円（赤字）</text>
+<path d="M40 790 H680" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="40" y="840" font-size="26" font-weight="400" fill="#3D444D" text-anchor="start">現金は戻っても、利益は残らないことがある。</text>
+</svg>

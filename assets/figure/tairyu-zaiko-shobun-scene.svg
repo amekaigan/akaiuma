@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="860" viewBox="0 0 720 860" role="img" aria-label="倉庫の棚の奥に、ほこりをかぶった段ボールが残っていて、管理表の仕入日を見て困っている人">
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="860" viewBox="0 0 720 860" role="img" aria-label="倉庫の棚の奥に、ほこりをかぶった段ボールが残っていて、管理表の仕入日の欄がない管理表を見て困っている人">
 <rect width="720" height="860" fill="#FFFFFF"/>
 <rect x="34" y="50" width="380" height="22" rx="11" fill="#EDB7BF"/>
 <text x="40" y="70" font-size="34" font-weight="700" fill="#1F2328">棚の奥で、箱が動かない</text>
@@ -11,8 +11,8 @@
 <rect x="320" y="180" width="100" height="90" rx="14" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="76" y="305" width="150" height="90" rx="14" fill="#EDB7BF"/>
 <rect x="70" y="310" width="150" height="90" rx="14" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="145" y="362" font-size="24" font-weight="700" fill="#1F2328" text-anchor="middle">仕入日</text>
-<text x="145" y="392" font-size="24" font-weight="700" fill="#A4243B" text-anchor="middle">2年前</text>
+<text x="145" y="362" font-size="24" font-weight="700" fill="#1F2328" text-anchor="middle">いつの</text>
+<text x="145" y="392" font-size="24" font-weight="700" fill="#A4243B" text-anchor="middle">箱？</text>
 <path d="M90 296 L84 284 M130 292 L130 278 M175 296 L182 284" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="256" y="325" width="90" height="70" rx="14" fill="#DCDFE3"/>
 <rect x="250" y="330" width="90" height="70" rx="14" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -29,7 +29,8 @@
 <path d="M560 250 L552 232 M582 244 L584 226 M604 250 L616 234" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="470" y="560" width="220" height="130" rx="14" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="490" y="600" font-size="24" font-weight="700" fill="#1F2328" text-anchor="start">管理表</text>
-<path d="M490 625 H670 M490 655 H640" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="490" y="640" font-size="24" font-weight="700" fill="#A4243B" text-anchor="start">仕入日：？</text>
+<path d="M490 668 H640" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="40" y="600" font-size="26" font-weight="700" fill="#1F2328" text-anchor="start"></text>
 <text x="40" y="750" font-size="28" font-weight="400" fill="#3D444D" text-anchor="start">残っている理由も、いつ手放すかも</text>
 <text x="40" y="792" font-size="28" font-weight="400" fill="#3D444D" text-anchor="start">決めていないと、箱は棚に居続ける。</text>

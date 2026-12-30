@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1120" viewBox="0 0 720 1120" role="img" aria-label="仕入日を起点に、値引きしない手、値引き、値引き幅の見直し、処分の順に進む流れ。区切りの期間は自店で決める空欄">
+<rect width="720" height="1120" fill="#FFFFFF"/>
+<rect x="34" y="50" width="400" height="22" rx="11" fill="#EDB7BF"/>
+<text x="40" y="70" font-size="34" font-weight="700" fill="#1F2328">仕入日から、打つ手の順番</text>
+<rect x="46" y="105" width="640" height="80" rx="14" fill="#EDB7BF"/>
+<rect x="40" y="110" width="640" height="80" rx="14" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="360" y="163" font-size="30" font-weight="700" fill="#1F2328" text-anchor="middle">仕入日</text>
+<path d="M110 202 V282 M98 268 L110 282 L122 268" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="160" y="210" width="250" height="56" rx="28" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="285" y="248" font-size="24" font-weight="700" fill="#3D444D" text-anchor="middle">区切り：＿＿</text>
+<rect x="46" y="295" width="640" height="110" rx="14" fill="#DCDFE3"/>
+<rect x="40" y="300" width="640" height="110" rx="14" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="70" y="346" font-size="30" font-weight="700" fill="#1F2328" text-anchor="start">値引きしない手</text>
+<text x="70" y="388" font-size="26" font-weight="400" fill="#3D444D" text-anchor="start">セット・オプション・販路の移動</text>
+<path d="M110 422 V502 M98 488 L110 502 L122 488" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="160" y="430" width="250" height="56" rx="28" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="285" y="468" font-size="24" font-weight="700" fill="#3D444D" text-anchor="middle">区切り：＿＿</text>
+<rect x="46" y="515" width="640" height="110" rx="14" fill="#EDB7BF"/>
+<rect x="40" y="520" width="640" height="110" rx="14" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="70" y="566" font-size="30" font-weight="700" fill="#1F2328" text-anchor="start">値引き</text>
+<text x="70" y="608" font-size="26" font-weight="400" fill="#3D444D" text-anchor="start">戻る現金と限界利益を先に計算</text>
+<path d="M110 642 V722 M98 708 L110 722 L122 708" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="160" y="650" width="250" height="56" rx="28" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="285" y="688" font-size="24" font-weight="700" fill="#3D444D" text-anchor="middle">区切り：＿＿</text>
+<rect x="46" y="735" width="640" height="110" rx="14" fill="#DCDFE3"/>
+<rect x="40" y="740" width="640" height="110" rx="14" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="70" y="786" font-size="30" font-weight="700" fill="#1F2328" text-anchor="start">値引き幅の見直し</text>
+<text x="70" y="828" font-size="26" font-weight="400" fill="#3D444D" text-anchor="start">変える前の数字と比べる</text>
+<path d="M110 862 V942 M98 928 L110 942 L122 928" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="160" y="870" width="250" height="56" rx="28" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="285" y="908" font-size="24" font-weight="700" fill="#3D444D" text-anchor="middle">区切り：＿＿</text>
+<rect x="46" y="955" width="640" height="110" rx="14" fill="#EDB7BF"/>
+<rect x="40" y="960" width="640" height="110" rx="14" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="70" y="1006" font-size="30" font-weight="700" fill="#A4243B" text-anchor="start">処分</text>
+<text x="70" y="1048" font-size="26" font-weight="400" fill="#3D444D" text-anchor="start">まとめ売り・返送・廃棄など</text>
+<text x="40" y="1130" font-size="26" font-weight="400" fill="#3D444D" text-anchor="start">区切りの長さと値引き幅は、</text>
+<text x="40" y="1168" font-size="26" font-weight="400" fill="#3D444D" text-anchor="start">商材と店ごとに決めて書き込む。</text>
+</svg>

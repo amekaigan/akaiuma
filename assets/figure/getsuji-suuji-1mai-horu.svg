@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="970" viewBox="0 0 720 970" role="img" aria-label="前月との差を確認し、在庫金額が増えた月は動く在庫と止まった在庫に分け、売上が増えたのに利益が増えない月は商品ごとの限界利益に戻り、固定費や広告費が増えた月はその中身を見る分岐">
+<rect width="720" height="970" fill="#FFFFFF"/>
+<rect x="34" y="50" width="386" height="22" rx="11" fill="#EDB7BF"/>
+<text x="40" y="70" font-size="34" font-weight="700" fill="#1F2328" text-anchor="start">前の月との差から掘る先</text>
+<rect x="166" y="105" width="400" height="90" rx="14" fill="#EDB7BF"/>
+<rect x="160" y="110" width="400" height="90" rx="14" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="360" y="166" font-size="28" font-weight="700" fill="#1F2328" text-anchor="middle">前月と比べて差が出た</text>
+<path d="M360 212 V262 M348 248 L360 262 L372 248" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="46" y="275" width="640" height="170" rx="14" fill="#DCDFE3"/>
+<rect x="40" y="280" width="640" height="170" rx="14" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="70" y="330" font-size="28" font-weight="700" fill="#1F2328" text-anchor="start">在庫金額が増えた</text>
+<text x="70" y="368" font-size="28" font-weight="700" fill="#1F2328" text-anchor="start"></text>
+<path d="M70 392 H650" fill="none" stroke="#656C76" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="6 8"/>
+<text x="70" y="428" font-size="26" font-weight="700" fill="#A4243B" text-anchor="start">→ 動く在庫と止まった在庫に分ける</text>
+<rect x="46" y="475" width="640" height="170" rx="14" fill="#DCDFE3"/>
+<rect x="40" y="480" width="640" height="170" rx="14" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="70" y="530" font-size="28" font-weight="700" fill="#1F2328" text-anchor="start">売上は増えたのに</text>
+<text x="70" y="568" font-size="28" font-weight="700" fill="#1F2328" text-anchor="start">利益が増えない</text>
+<path d="M70 592 H650" fill="none" stroke="#656C76" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="6 8"/>
+<text x="70" y="628" font-size="26" font-weight="700" fill="#A4243B" text-anchor="start">→ 商品ごとの限界利益に戻る</text>
+<rect x="46" y="675" width="640" height="170" rx="14" fill="#DCDFE3"/>
+<rect x="40" y="680" width="640" height="170" rx="14" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="70" y="730" font-size="28" font-weight="700" fill="#1F2328" text-anchor="start">固定費・広告費が増えた</text>
+<text x="70" y="768" font-size="28" font-weight="700" fill="#1F2328" text-anchor="start"></text>
+<path d="M70 792 H650" fill="none" stroke="#656C76" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="6 8"/>
+<text x="70" y="828" font-size="26" font-weight="700" fill="#A4243B" text-anchor="start">→ その費用の中身を見る</text>
+<text x="40" y="900" font-size="26" font-weight="400" fill="#3D444D" text-anchor="start">表は原因を決めない。</text>
+<text x="40" y="938" font-size="26" font-weight="400" fill="#3D444D" text-anchor="start">調べ始める場所を示すだけ。</text>
+</svg>

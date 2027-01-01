@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="740" viewBox="0 0 720 740" role="img" aria-label="店の前まで来たお客さんが、商品ページを見て買わずに帰っていく場面">
+<rect width="720" height="740" fill="#FFFFFF"/>
+<rect x="34" y="50" width="420" height="22" rx="11" fill="#EDB7BF"/><text x="40" y="70" font-size="34" font-weight="700" fill="#1F2328" text-anchor="start">人は来るのに、買われない</text>
+<path d="M60 210 L90 130 H350 L380 210 Z" fill="#EDB7BF" transform="translate(6 -5)"/><path d="M60 210 L90 130 H350 L380 210 Z" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M60 210 V470 H380 V210" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M124 130 L114 210 M196 130 L192 210 M260 130 L264 210 M322 130 L330 210" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="102" y="255" width="110" height="90" rx="14" fill="#DCDFE3"/><rect x="96" y="260" width="110" height="90" rx="14" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M151 260 V350 M96 292 H206" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="242" y="255" width="110" height="90" rx="14" fill="#DCDFE3"/><rect x="236" y="260" width="110" height="90" rx="14" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M291 260 V350 M236 292 H346" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="220" y="410" font-size="28" font-weight="700" fill="#1F2328" text-anchor="middle">商品ページ</text>
+<circle cx="506" cy="245" r="40" fill="#DCDFE3"/><circle cx="500" cy="250" r="40" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="486" cy="247" r="3.5" fill="#1F2328"/><circle cx="514" cy="247" r="3.5" fill="#1F2328"/><path d="M489 268 Q500 259 511 268" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M446 378 Q450 302 500 298 Q550 302 554 378" fill="#EDB7BF" transform="translate(6 -5)"/><path d="M446 378 Q450 302 500 298 Q550 302 554 378" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="636" cy="325" r="40" fill="#DCDFE3"/><circle cx="630" cy="330" r="40" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="616" cy="327" r="3.5" fill="#1F2328"/><circle cx="644" cy="327" r="3.5" fill="#1F2328"/><path d="M619 348 Q630 339 641 348" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M576 458 Q580 382 630 378 Q680 382 684 458" fill="#DCDFE3" transform="translate(6 -5)"/><path d="M576 458 Q580 382 630 378 Q680 382 684 458" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M500 484 H640 M626 472 L640 484 L626 496" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="570" y="532" font-size="26" font-weight="400" fill="#3D444D" text-anchor="middle">帰っていく</text>
+<path d="M40 568 H680" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="40" y="622" font-size="28" font-weight="400" fill="#3D444D" text-anchor="start">広告費をかけて人を増やしても、</text>
+<text x="40" y="664" font-size="28" font-weight="400" fill="#3D444D" text-anchor="start">買う割合が低いままなら、</text>
+<text x="40" y="706" font-size="28" font-weight="700" fill="#A4243B" text-anchor="start">帰る人も一緒に増える。</text>
+</svg>

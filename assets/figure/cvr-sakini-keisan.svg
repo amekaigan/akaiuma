@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="890" viewBox="0 0 720 890" role="img" aria-label="広告費2万円で1,000セッションを集めたとき、CVRが1.0％なら注文10件でROAS250％、1.5％なら注文15件でROAS375％になる計算例">
+<rect width="720" height="890" fill="#FFFFFF"/>
+<rect x="34" y="50" width="420" height="22" rx="11" fill="#EDB7BF"/><text x="40" y="70" font-size="34" font-weight="700" fill="#1F2328" text-anchor="start">同じ広告費2万円で比べる</text>
+<rect x="46" y="115" width="640" height="120" rx="14" fill="#DCDFE3"/><rect x="40" y="120" width="640" height="120" rx="14" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="70" y="170" font-size="28" font-weight="700" fill="#1F2328" text-anchor="start">クリック単価20円 × 1,000セッション</text>
+<text x="70" y="212" font-size="28" font-weight="400" fill="#1F2328" text-anchor="start">広告費 2万円 ／ 単価5,000円</text>
+<rect x="46" y="315" width="640" height="210" rx="14" fill="#DCDFE3"/><rect x="40" y="320" width="640" height="210" rx="14" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="70" y="370" font-size="34" font-weight="700" fill="#1F2328" text-anchor="start">CVR 1.0％</text>
+<text x="70" y="420" font-size="28" font-weight="400" fill="#1F2328" text-anchor="start">注文 10件</text>
+<text x="70" y="462" font-size="28" font-weight="400" fill="#1F2328" text-anchor="start">売上 5万円</text>
+<text x="70" y="504" font-size="30" font-weight="700" fill="#A4243B" text-anchor="start">ROAS 250％</text>
+<rect x="420" y="356" width="32" height="32" rx="6" fill="#FFFFFF" stroke="#1F2328" stroke-width="3"/>
+<rect x="466" y="356" width="32" height="32" rx="6" fill="#FFFFFF" stroke="#1F2328" stroke-width="3"/>
+<rect x="512" y="356" width="32" height="32" rx="6" fill="#FFFFFF" stroke="#1F2328" stroke-width="3"/>
+<rect x="558" y="356" width="32" height="32" rx="6" fill="#FFFFFF" stroke="#1F2328" stroke-width="3"/>
+<rect x="604" y="356" width="32" height="32" rx="6" fill="#FFFFFF" stroke="#1F2328" stroke-width="3"/>
+<rect x="420" y="402" width="32" height="32" rx="6" fill="#FFFFFF" stroke="#1F2328" stroke-width="3"/>
+<rect x="466" y="402" width="32" height="32" rx="6" fill="#FFFFFF" stroke="#1F2328" stroke-width="3"/>
+<rect x="512" y="402" width="32" height="32" rx="6" fill="#FFFFFF" stroke="#1F2328" stroke-width="3"/>
+<rect x="558" y="402" width="32" height="32" rx="6" fill="#FFFFFF" stroke="#1F2328" stroke-width="3"/>
+<rect x="604" y="402" width="32" height="32" rx="6" fill="#FFFFFF" stroke="#1F2328" stroke-width="3"/>
+<rect x="46" y="575" width="640" height="210" rx="14" fill="#EDB7BF"/><rect x="40" y="580" width="640" height="210" rx="14" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="70" y="630" font-size="34" font-weight="700" fill="#1F2328" text-anchor="start">CVR 1.5％</text>
+<text x="70" y="680" font-size="28" font-weight="400" fill="#1F2328" text-anchor="start">注文 15件</text>
+<text x="70" y="722" font-size="28" font-weight="400" fill="#1F2328" text-anchor="start">売上 7万5千円</text>
+<text x="70" y="764" font-size="30" font-weight="700" fill="#A4243B" text-anchor="start">ROAS 375％</text>
+<rect x="420" y="616" width="32" height="32" rx="6" fill="#FFFFFF" stroke="#1F2328" stroke-width="3"/>
+<rect x="466" y="616" width="32" height="32" rx="6" fill="#FFFFFF" stroke="#1F2328" stroke-width="3"/>
+<rect x="512" y="616" width="32" height="32" rx="6" fill="#FFFFFF" stroke="#1F2328" stroke-width="3"/>
+<rect x="558" y="616" width="32" height="32" rx="6" fill="#FFFFFF" stroke="#1F2328" stroke-width="3"/>
+<rect x="604" y="616" width="32" height="32" rx="6" fill="#FFFFFF" stroke="#1F2328" stroke-width="3"/>
+<rect x="420" y="662" width="32" height="32" rx="6" fill="#FFFFFF" stroke="#1F2328" stroke-width="3"/>
+<rect x="466" y="662" width="32" height="32" rx="6" fill="#FFFFFF" stroke="#1F2328" stroke-width="3"/>
+<rect x="512" y="662" width="32" height="32" rx="6" fill="#FFFFFF" stroke="#1F2328" stroke-width="3"/>
+<rect x="558" y="662" width="32" height="32" rx="6" fill="#FFFFFF" stroke="#1F2328" stroke-width="3"/>
+<rect x="604" y="662" width="32" height="32" rx="6" fill="#FFFFFF" stroke="#1F2328" stroke-width="3"/>
+<rect x="420" y="708" width="32" height="32" rx="6" fill="#FFFFFF" stroke="#1F2328" stroke-width="3"/>
+<rect x="466" y="708" width="32" height="32" rx="6" fill="#FFFFFF" stroke="#1F2328" stroke-width="3"/>
+<rect x="512" y="708" width="32" height="32" rx="6" fill="#FFFFFF" stroke="#1F2328" stroke-width="3"/>
+<rect x="558" y="708" width="32" height="32" rx="6" fill="#FFFFFF" stroke="#1F2328" stroke-width="3"/>
+<rect x="604" y="708" width="32" height="32" rx="6" fill="#FFFFFF" stroke="#1F2328" stroke-width="3"/>
+<path d="M360 255 V299 M348 285 L360 299 L372 285" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="40" y="850" font-size="24" font-weight="400" fill="#656C76" text-anchor="start">※仕組みを示す計算例。実際の数字ではない</text>
+</svg>

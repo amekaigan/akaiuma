@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="900" viewBox="0 0 720 900" role="img" aria-label="別の商品ページへの動線では一緒に買う人が数％、商品のオプションとして付け加える形では5〜6割だったという筆者の店での比較">
+<rect width="720" height="900" fill="#FFFFFF"/>
+<rect x="34" y="50" width="420" height="22" rx="11" fill="#EDB7BF"/><text x="40" y="70" font-size="34" font-weight="700" fill="#1F2328" text-anchor="start">一緒に買ってもらう見せ方</text>
+<rect x="46" y="115" width="640" height="330" rx="14" fill="#DCDFE3"/><rect x="40" y="120" width="640" height="330" rx="14" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="70" y="172" font-size="32" font-weight="700" fill="#1F2328" text-anchor="start">別の商品ページへ案内する</text>
+<rect x="70" y="205" width="170" height="110" rx="12" fill="#FFFFFF" stroke="#1F2328" stroke-width="3.5"/>
+<text x="155" y="270" font-size="28" font-weight="700" fill="#1F2328" text-anchor="middle">スマホ</text>
+<path d="M262 260 H352 M338 248 L352 260 L338 272" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="375" y="205" width="230" height="110" rx="12" fill="#FFFFFF" stroke="#1F2328" stroke-width="3.5"/>
+<text x="490" y="254" font-size="28" font-weight="700" fill="#1F2328" text-anchor="middle">スマホケース</text>
+<text x="490" y="292" font-size="26" font-weight="400" fill="#1F2328" text-anchor="middle">の商品ページ</text>
+<text x="70" y="372" font-size="26" font-weight="400" fill="#1F2328" text-anchor="start">一緒に買った人</text>
+<text x="70" y="424" font-size="44" font-weight="700" fill="#A4243B" text-anchor="start">数％</text>
+<rect x="46" y="485" width="640" height="340" rx="14" fill="#EDB7BF"/><rect x="40" y="490" width="640" height="340" rx="14" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="70" y="542" font-size="32" font-weight="700" fill="#1F2328" text-anchor="start">商品のオプションとして付ける</text>
+<rect x="70" y="572" width="535" height="130" rx="12" fill="#FFFFFF" stroke="#1F2328" stroke-width="3.5"/>
+<text x="95" y="622" font-size="28" font-weight="700" fill="#1F2328" text-anchor="start">スマホ</text>
+<rect x="95" y="646" width="32" height="32" rx="6" fill="none" stroke="#1F2328" stroke-width="3.5"/>
+<path d="M102 662 L110 670 L122 652" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="145" y="672" font-size="28" font-weight="400" fill="#1F2328" text-anchor="start">スマホケースも一緒に買う</text>
+<text x="70" y="756" font-size="26" font-weight="400" fill="#1F2328" text-anchor="start">付け加えた人</text>
+<text x="70" y="808" font-size="44" font-weight="700" fill="#A4243B" text-anchor="start">5〜6割</text>
+<text x="40" y="878" font-size="24" font-weight="400" fill="#656C76" text-anchor="start">※筆者の店での結果。商品や価格で変わる</text>
+</svg>

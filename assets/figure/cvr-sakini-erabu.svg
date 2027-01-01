@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="945" viewBox="0 0 720 945" role="img" aria-label="3つの商品で、セッション数と1個あたりの利益から、CVRが0.2ポイント上がったときに増える利益を比べた計算例。商品Aが4,000円で最も大きい">
+<rect width="720" height="945" fill="#FFFFFF"/>
+<rect x="34" y="50" width="318" height="22" rx="11" fill="#EDB7BF"/><text x="40" y="70" font-size="34" font-weight="700" fill="#1F2328" text-anchor="start">どの商品から直すか</text>
+<text x="40" y="120" font-size="26" font-weight="400" fill="#3D444D" text-anchor="start">CVRが0.2ポイント上がったときに増える利益</text>
+<rect x="46" y="160" width="640" height="190" rx="14" fill="#EDB7BF"/><rect x="40" y="165" width="640" height="190" rx="14" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="70" y="213" font-size="32" font-weight="700" fill="#1F2328" text-anchor="start">商品A</text>
+<text x="70" y="257" font-size="26" font-weight="400" fill="#1F2328" text-anchor="start">2,000セッション × 0.2％ ＝ 4件</text>
+<text x="70" y="297" font-size="26" font-weight="400" fill="#1F2328" text-anchor="start">1個あたりの利益 1,000円</text>
+<rect x="70" y="315" width="400" height="20" rx="6" fill="#1F2328"/>
+<text x="486" y="335" font-size="28" font-weight="700" fill="#A4243B" text-anchor="start">4,000円</text>
+<rect x="46" y="385" width="640" height="190" rx="14" fill="#DCDFE3"/><rect x="40" y="390" width="640" height="190" rx="14" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="70" y="438" font-size="32" font-weight="700" fill="#1F2328" text-anchor="start">商品B</text>
+<text x="70" y="482" font-size="26" font-weight="400" fill="#1F2328" text-anchor="start">300セッション × 0.2％ ＝ 0.6件</text>
+<text x="70" y="522" font-size="26" font-weight="400" fill="#1F2328" text-anchor="start">1個あたりの利益 1,500円</text>
+<rect x="70" y="540" width="90" height="20" rx="6" fill="#1F2328"/>
+<text x="176" y="560" font-size="28" font-weight="700" fill="#A4243B" text-anchor="start">900円</text>
+<rect x="46" y="610" width="640" height="190" rx="14" fill="#DCDFE3"/><rect x="40" y="615" width="640" height="190" rx="14" fill="none" stroke="#1F2328" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="70" y="663" font-size="32" font-weight="700" fill="#1F2328" text-anchor="start">商品C</text>
+<text x="70" y="707" font-size="26" font-weight="400" fill="#1F2328" text-anchor="start">2,000セッション × 0.2％ ＝ 4件</text>
+<text x="70" y="747" font-size="26" font-weight="400" fill="#1F2328" text-anchor="start">1個あたりの利益 300円</text>
+<rect x="70" y="765" width="120" height="20" rx="6" fill="#1F2328"/>
+<text x="206" y="785" font-size="28" font-weight="700" fill="#A4243B" text-anchor="start">1,200円</text>
+<text x="40" y="870" font-size="28" font-weight="700" fill="#1F2328" text-anchor="start">人が来ていて、利益が残る商品から直す。</text>
+<text x="40" y="910" font-size="24" font-weight="400" fill="#656C76" text-anchor="start">※計算例。広告費は引いていない</text>
+</svg>
